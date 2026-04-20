@@ -51,7 +51,7 @@
 ## 致谢
 
 本模板基于 [Shifan He 的福州大学研究生毕业论文模板](https://www.overleaf.com/latex/templates/fu-zhou-da-xue-yan-jiu-sheng-bi-ye-lun-wen-mo-ban/pdccsztcptxy) 修改，感谢学长的贡献。  
-感谢 Xiuqi Cui 对模板样式提出的宝贵建议。
+感谢 [Xiuqi Cui](https://dreambinary.github.io/) 对模板样式提出的宝贵建议。
 
 ## 参与贡献
 
