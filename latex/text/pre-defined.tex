@@ -50,7 +50,7 @@
 %论文尺寸为A4，全文页面设置为：上下2.54cm，左右3.17cm，含有大量图表可微调。页边距0.5cm
 % \geometry{a4paper,left=3.17cm,right=3.17cm,top=2.54cm,bottom=2.54cm,bindingoffset=0.5cm} 
 
-\setCJKmainfont{simsun.ttc} %文中中文为宋体
+\setCJKmainfont[Path=font/]{simsun.ttc} %文中中文为宋体
 \setmainfont{Times New Roman} %文中英文为新罗马
 \setlength{\baselineskip}{20pt} %行距为固定值20磅
 
@@ -58,28 +58,28 @@
 %-------------------------------------------------------
 %-                        字体设置                       -%
 %-------------------------------------------------------
-\setCJKfamilyfont{song}{simsun.ttc}
-\setCJKfamilyfont{fs}{simfang.ttf}
-\setCJKfamilyfont{kai}{simkai.ttf}
-\setCJKfamilyfont{hei}{simhei.ttf}
+\setCJKfamilyfont{song}[Path=font/]{simsun.ttc}
+\setCJKfamilyfont{fs}[Path=font/]{simfang.ttf}
+\setCJKfamilyfont{kai}[Path=font/]{simkai.ttf}
+\setCJKfamilyfont{hei}[Path=font/]{simhei.ttf}
 
 \newcommand{\song}{\CJKfamily{song}}    % 宋体   (simsun.ttc)
-\newcommand{\fs}{\CJKfamily{fs}}        % 仿宋体  (simfs.ttf)
+\newcommand{\fs}{\CJKfamily{fs}}        % 仿宋体  (simfang.ttf)
 \newcommand{\kai}{\CJKfamily{kai}}      % 楷体   (simkai.ttf)
 \newcommand{\hei}{\CJKfamily{hei}}      % 黑体   (simhei.ttf)
 
 %设置加粗体
 %加粗楷体
-\setCJKfamilyfont{kaitib}{simkai.ttf}[AutoFakeBold]
+\setCJKfamilyfont{kaitib}[Path=font/,AutoFakeBold]{simkai.ttf}
 \newcommand{\kaitib}{\CJKfamily{kaitib}}
 %加粗仿宋体
-\setCJKfamilyfont{fangsongti}{simfang.ttf}[AutoFakeBold]
+\setCJKfamilyfont{fangsongti}[Path=font/,AutoFakeBold]{simfang.ttf}
 \newcommand{\fangsongti}{\CJKfamily{fangsongti}}
 %加粗黑体
-\setCJKfamilyfont{heitib}{simhei.ttf}[AutoFakeBold]
+\setCJKfamilyfont{heitib}[Path=font/,AutoFakeBold]{simhei.ttf}
 \newcommand{\heitib}{\CJKfamily{heitib}}
 %加粗宋体
-\setCJKfamilyfont{songtib}{simsun.ttc}[AutoFakeBold]
+\setCJKfamilyfont{songtib}[Path=font/,AutoFakeBold]{simsun.ttc}
 \newcommand{\songtib}{\CJKfamily{songtib}}
 %正文加粗快捷键
 \newcommand{\tbf}{\bfseries \songtib}
@@ -166,7 +166,7 @@
 %-------------------------------------------------------
 %-                        文献来源                       -%
 %-------------------------------------------------------
-\addbibresource{Text/reference.bib}
+\addbibresource{text/reference.bib}
 %-------------------------------------------------------
 %-                        Page Control                  -%
 %-------------------------------------------------------
@@ -215,4 +215,4 @@
 \makeatother
 
 
-\input{Text/titlepage-define} % 自定义封面命令
+\input{text/titlepage-define} % 自定义封面命令
