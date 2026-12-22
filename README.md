@@ -44,3 +44,12 @@ LaTeX 和 Typst 各自带有 `font/`、文献库和图片，复制所选目录�
 本模板由[亦瑾](https://github.com/yJader)发起，参考了 [Shifan He 的福州大学研究生毕业论文模板](https://www.overleaf.com/latex/templates/fu-zhou-da-xue-yan-jiu-sheng-bi-ye-lun-wen-mo-ban/pdccsztcptxy)。感谢 [Xiuqi Cui](https://dreambinary.github.io/) 提供的样式建议。欢迎通过 Issue 或 Pull Request 参与改进。
 
 项目采用 [CC BY 4.0](./LICENSE) 许可。
+
+## 参与贡献
+
+如有建议或希望参与改进，请联系 <yjader@foxmail.com>。
+
+## 相关项目
+
+- [FZU-SINTEF-Beamer-Template](https://github.com/yJader/FZU-SINTEF-Beamer-Template): 一个基于sintef主题的福州大学LaTeX幻灯片模板，适用于福州大学的学术报告、课程展示、毕业设计答辩等场合。
+- [pdf2pptx](https://github.com/yJader/pdf2pptx): 将pdf转为pptx格式, 并将pdfnote转为pptx的备注
